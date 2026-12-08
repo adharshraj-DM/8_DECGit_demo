@@ -1,0 +1,5 @@
+Machine learning is a field of artificial intelligence that enables computers to learn patterns from data and improve their performance without being explicitly programmed for every task. It is commonly used for tasks such as image recognition, speech processing, recommendation systems, fraud detection, and language translation.
+
+Machine learning systems are generally trained with examples. During training, an algorithm adjusts its parameters to reduce errors or discover useful structures in the data. Supervised learning uses labeled examples, while unsupervised learning finds patterns in unlabeled data. Reinforcement learning allows a system to learn through rewards and penalties while interacting with an environment.
+
+Effective machine learning depends on representative data, appropriate algorithms, careful evaluation, and attention to bias and privacy. Models must be tested on unseen data to assess whether they can generalize. Responsible use includes transparency, fairness, security, and regular monitoring after deployment.
