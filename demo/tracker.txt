@@ -1,1 +1,16 @@
-Write a clear, concise, and helpful response to the user's request. Ask a clarifying question if essential information is missing.
+Write a clear, concise,
+ and helpful response to the user's request. 
+Ask a clarifying question if essential information is missing.
+
+
+
+
+
+
+
+
+==============2nd Commit=================
+Today, Wednesday, December 9, 2026,
+ is International Anti-Corruption Day, 
+ and in Hyderabad, it's the final day of the Invest Telangana 
+Global Summit 2026 alongside several evening events.
